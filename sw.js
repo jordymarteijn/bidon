@@ -18,7 +18,7 @@ self.addEventListener('fetch', e => {
   if (r.mode === 'navigate' && u.origin === location.origin) {        // nieuwste versie, anders de bewaarde
     const key = u.pathname.endsWith('/en.html') ? 'en.html' : './';   // Engels en Nederlands apart
     e.respondWith((async () => {
-      const net = fetch(r).then(x => { if (x.ok) e.waitUntil(put(APP, key, x.clone())); return x; });
+      const net = fetch(r.url, { cache: 'no-cache' }).then(x => { if (x.ok) e.waitUntil(put(APP, key, x.clone())); return x; });
       net.catch(() => {});
       const old = await caches.match(key, { cacheName: APP });
       if (!old) return net;
