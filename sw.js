@@ -1,9 +1,9 @@
 // Bidon offline: de app zelf altijd, kaarttegels alleen als je ze al hebt bekeken
-const APP = 'bidon-app-1', TILES = 'bidon-tegels-1', MAX = 1500;
+const APP = 'bidon-app-2', TILES = 'bidon-tegels-1', MAX = 1500;
 const LIB = ['https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css', 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(APP);
-  await c.addAll(['./', 'manifest.json', 'icon-180.png', 'icon-192.png']);
+  await c.addAll(['./', 'en.html', 'manifest.json', 'icon-180.png', 'icon-192.png']);
   await c.addAll(LIB.map(u => new Request(u, { mode: 'cors' })));
   self.skipWaiting();
 })()));
@@ -16,10 +16,11 @@ self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== 'GET') return;
   if (r.mode === 'navigate' && u.origin === location.origin) {        // nieuwste versie, anders de bewaarde
+    const key = u.pathname.endsWith('/en.html') ? 'en.html' : './';   // Engels en Nederlands apart
     e.respondWith((async () => {
-      const net = fetch(r).then(x => { if (x.ok) e.waitUntil(put(APP, './', x.clone())); return x; });
+      const net = fetch(r).then(x => { if (x.ok) e.waitUntil(put(APP, key, x.clone())); return x; });
       net.catch(() => {});
-      const old = await caches.match('./', { cacheName: APP });
+      const old = await caches.match(key, { cacheName: APP });
       if (!old) return net;
       return Promise.race([net, new Promise(z => setTimeout(z, 4000))]).then(x => x || old.clone(), () => old.clone());
     })());

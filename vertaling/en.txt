@@ -1,0 +1,722 @@
+<title>Bidon routeplanner</title>
+<title>Bidon route planner</title>
+
+Dutch-language bikepacking planner
+English-language bikepacking planner
+
+>Zo werkt het<
+>How it works<
+
+>Vragen<
+>Questions<
+
+<h1>Nooit meer met een lege bidon.</h1>
+<h1>Never ride on an empty bottle.</h1>
+
+Open je GPX-route en zie elke plek om te eten, drinken, slapen en sleutelen, plus de lange stukken waar niets is.
+Open your GPX route and see every place to eat, drink, sleep and fix your bike, plus the long stretches with nothing at all.
+
+Kies of sleep een GPX-bestand
+Choose or drop a GPX file
+
+Je bestand blijft in deze browser
+Your file stays in this browser
+
+Zoek naast de route tot
+Search within
+
+Probeer Rondje Zeeland
+Try the Zeeland loop
+
+Een lijn op de kaart zegt niet waar je kunt eten
+A line on a map won’t tell you where to eat
+
+Sleep de glazen knop: links alleen je route, rechts wat erlangs ligt.
+Drag the glass handle: just your route on the left, what lies along it on the right.
+
+aria-label="Rondje Zeeland met voorzieningen en lege stukken"
+aria-label="Zeeland loop with places and empty stretches"
+
+Vergelijk route zonder en met voorzieningen
+Compare the route without and with places
+
+>Alleen je route<
+>Just your route<
+
+>Met Bidon<
+>With Bidon<
+
+Ken het lege stuk
+Know the empty stretch
+
+De langste stukken zonder water of eten, met het punt waar ze beginnen en hoeveel je moet meenemen.
+The longest stretches without water or food, where each one starts and how much to carry.
+
+Dagen die uitkomen
+Days that work out
+
+Zeg hoe ver je per dag wilt en waar je graag slaapt. Bidon deelt de route in en zoekt een bed.
+Say how far you want to ride each day and where you like to sleep. Bidon splits the route and finds a bed.
+
+Open als je er bent
+Open when you get there
+
+Elke stop krijgt een aankomsttijd, en die wordt naast de openingstijden gelegd.
+Every stop gets an arrival time, which is checked against its opening hours.
+
+Jouw routes staan in deze browser. De voorbeelden volgen een globale lijn tussen echte plaatsen; hun voorzieningen en openingstijden zijn verzonnen.
+Your routes are kept in this browser. The examples follow a rough line between real towns; their places and opening hours are made up.
+
+>Back-up opslaan<
+>Save backup<
+
+>Back-up terugzetten<
+>Restore backup<
+
+Je routes staan alleen in deze browser. Een back-up zet ze ook over naar een ander apparaat of naar de app op je beginscherm.
+Your routes only exist in this browser. A backup also moves them to another device or to the app on your home screen.
+
+Goed om te weten
+Good to know
+
+Hoe zet ik Bidon op mijn beginscherm?
+How do I add Bidon to my home screen?
+
+Op een iPhone: open deze pagina in Safari, tik op de deelknop en kies ‘Zet op beginscherm’. Bidon opent dan als app en werkt ook zonder bereik, met je bewaarde routes, stops en de stukken kaart die je al hebt bekeken. De app heeft een eigen opslag: maak eerst een back-up en zet die in de app terug.
+On an iPhone: open this page in Safari, tap the share button and choose ‘Add to Home Screen’. Bidon then opens as an app and works without signal, with your saved routes, stops and the parts of the map you have already viewed. The app has its own storage: save a backup first and restore it in the app.
+
+Hoe deel ik een plan?
+How do I share a plan?
+
+Open de route, tik op de downloadknop en kies ‘Deel plan met een link’. De route en je stops zitten in de link zelf. Wie hem opent, krijgt een eigen kopie om aan te passen.
+Open the route, tap the download button and choose ‘Share plan with a link’. The route and your stops are inside the link itself. Whoever opens it gets their own copy to change.
+
+Waar komen de plekken vandaan?
+Where do the places come from?
+
+Uit OpenStreetMap, dat door vrijwilligers wordt bijgehouden. Een plek kan gesloten, verhuisd of nog niet ingevoerd zijn. Een ontbrekende winkel telt dus als een langer leeg stuk.
+From OpenStreetMap, which is kept up to date by volunteers. A place may have closed, moved or not been added yet. A missing shop therefore counts as a longer empty stretch.
+
+Wat gebeurt er met mijn GPX?
+What happens to my GPX?
+
+Het bestand wordt in je browser gelezen en niet geüpload. Om plekken te vinden gaan vereenvoudigde coördinaten van de route naar Postpass van Geofabrik, een openbare dienst met OpenStreetMap-gegevens. Reageert die niet, dan gaat dezelfde vraag naar Overpass.
+The file is read in your browser and is not uploaded. To find places, simplified coordinates of the route go to Postpass by Geofabrik, a public service with OpenStreetMap data. If it does not respond, the same question goes to Overpass.
+
+Hoe betrouwbaar zijn aankomst- en openingstijden?
+How reliable are arrival times and opening hours?
+
+Kan het mee op mijn fietscomputer?
+Does it work with my bike computer?
+
+Je exporteert de hele route of één dag als FIT, TCX of GPX, met alleen de stops in je plan. FIT werkt meestal het best op Garmin en Wahoo.
+You export the whole route or a single day as FIT, TCX or GPX, with only the stops in your plan. FIT usually works best on Garmin and Wahoo.
+
+<p>Ja. 
+<p>Yes. 
+
+Plekken en kaart © 
+Places and map © 
+
+OpenStreetMap-bijdragers</a>
+OpenStreetMap contributors</a>
+
+Gemeentegrenzen: CBS / Kadaster via cartomap
+Municipal boundaries: CBS / Kadaster via cartomap
+
+aria-label="Terug naar start"
+aria-label="Back to start"
+
+aria-label="Naam van de route"
+aria-label="Route name"
+
+aria-label="Exporteer"
+aria-label="Export"
+
+aria-label="Soorten plekken"
+aria-label="Kinds of places"
+
+aria-label="Paneel groter of kleiner"
+aria-label="Expand or collapse panel"
+
+data-t="places">Plekken<
+data-t="places">Places<
+
+data-t="gaps">Leeg<
+data-t="gaps">Gaps<
+
+data-t="ride">Rit<
+data-t="ride">Ride<
+
+Profiel van de route met voorzieningen, lege stukken en dagen
+Route profile with places, empty stretches and days
+
+</svg>Kaart</button>
+</svg>Map</button>
+
+aria-label="Inzoomen"
+aria-label="Zoom in"
+
+aria-label="Uitzoomen"
+aria-label="Zoom out"
+
+aria-label="Toon hele route"
+aria-label="Show whole route"
+
+aria-label="Eigen plek toevoegen"
+aria-label="Add your own place"
+
+Wat wil je meenemen?
+What do you want to take?
+
+FIT voor Garmin en Wahoo
+FIT for Garmin and Wahoo
+
+Rapport om te printen
+Printable report
+
+>Deel plan met een link<
+>Share plan with a link<
+
+<h3 id="btx">Route lezen</h3>
+<h3 id="btx">Reading route</h3>
+
+Voortgang van het zoeken
+Search progress
+
+>Stop met zoeken<
+>Stop searching<
+
+<h3>Eigen plek toevoegen</h3>
+<h3>Add your own place</h3>
+
+<label class="sm">Naam<
+<label class="sm">Name<
+
+<label class="sm">Soort<
+<label class="sm">Kind<
+
+value="ok">Voeg toe<
+value="ok">Add<
+
+>Annuleer<
+>Cancel<
+
+n:'Eten en drinken'
+n:'Food and drink'
+
+n:'Supermarkt'
+n:'Supermarket'
+
+n:'Winkeltje'
+n:'Small shop'
+
+n:'Tankstation'
+n:'Petrol station'
+
+n:'Slapen'
+n:'Lodging'
+
+n:'Fietsenmaker'
+n:'Bike shop'
+
+n:'Apotheek'
+n:'Pharmacy'
+
+n:'Bezienswaardig'
+n:'Sights'
+
+toLocaleString('nl-NL'
+toLocaleString('en-GB'
+
+['zo','ma','di','wo','do','vr','za']
+['Sun','Mon','Tue','Wed','Thu','Fri','Sat']
+
+['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec']
+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
+
+Math.floor(m/60)+' u'
+Math.floor(m/60)+' h'
+
+kan in de winter dicht zijn
+may be off in winter
+
+tijden onbekend
+hours unknown
+
+>dicht</span>'
+>closed</span>'
+
+n:'Rondje Zeeland'
+n:'Zeeland loop'
+
+Over de dammen, langs de Oosterschelde en terug door Zuid-Beveland
+Across the storm-surge dams, along the Eastern Scheldt and back through South Beveland
+
+n:'Hollandse kust'
+n:'Dutch North Sea coast'
+
+Van Hoek van Holland door de duinen naar Den Helder
+From Hook of Holland through the dunes to Den Helder
+
+n:'Rondje Veluwe'
+n:'Veluwe loop'
+
+Lange bospaden en weinig water tussen Arnhem en Nunspeet
+Long forest tracks and little water between Arnhem and Nunspeet
+
+['Café','Lunchroom','Bakker','Restaurant']
+['Café','Lunchroom','Bakery','Restaurant']
+
+['Supermarkt','Buurtsuper']
+['Supermarket','Grocery']
+
+['Dorpswinkel','Gemakswinkel']
+['Village shop','Corner shop']
+
+['Tankstation']
+['Petrol station']
+
+['Fietsenmaker']
+['Bike shop']
+
+['Apotheek']
+['Pharmacy']
+
+['Pension','Hotel']
+['Guest house','Hotel']
+
+c:['Camping']
+c:['Campsite']
+
+['Uitkijkpunt','Oude kern']
+['Viewpoint','Old town']
+
+['Watertappunt']
+['Water tap']
+
+Dit bestand is geen geldige GPX.
+This file is not a valid GPX.
+
+In dit bestand staat geen route of track.
+There is no route or track in this file.
+
+Deze route is te kort om te plannen.
+This route is too short to plan.
+
+drinking_water:'Drinkwater',water_point:'Drinkwater',bicycle_repair_station:'Reparatiezuil',camp_site:'Camping',viewpoint:'Uitzichtpunt'
+drinking_water:'Drinking water',water_point:'Drinking water',bicycle_repair_station:'Repair station',camp_site:'Campsite',viewpoint:'Viewpoint'
+
+Dit is geen back-up van Bidon.
+This is not a Bidon backup.
+
+Dit bestand is groter dan 25 MB.
+This file is larger than 25 MB.
+
+`Deel ${Math.min(di+1,dn)} van ${dn}, `
+`Part ${Math.min(di+1,dn)} of ${dn}, `
+
+ bezig. $
+ so far. $
+
+Meestal duurt dit maar even.
+This usually takes a moment.
+
+De kaartdienst is traag, maar het zoeken loopt nog.
+The map service is slow, but the search is still running.
+
+'Plekken zoeken langs '
+'Searching for places along '
+
+Deze browser kan de route niet bewaren. Exporteer hem om hem te houden.
+This browser can’t save the route. Export it to keep it.
+
+Er zijn nog geen eigen routes om te bewaren
+You have no routes of your own to back up yet
+
+'Bidon back-up '
+'Bidon backup '
+
+Er is te weinig ruimte in deze browser
+This browser is out of space
+
+`${n} ${n==1?'route':'routes'} teruggezet`
+`${n} ${n==1?'route':'routes'} restored`
+
+Je had deze routes al
+You already have these routes
+
+Geen routes gevonden in dit bestand
+No routes found in this file
+
+Delen werkt niet in deze browser. Gebruik een back-up.
+Sharing doesn’t work in this browser. Use a backup instead.
+
+Link gekopieerd
+Link copied
+
+Kopiëren is niet gelukt
+Copying failed
+
+Deze link is niet compleet of beschadigd
+This link is incomplete or damaged
+
+n+' plekken'
+n+' places'
+
+<p>Op ${dist(p.km,1)}, ${p.off<.05?'direct aan de route':nf(p.off*1000/10)*10+' m opzij'}<br>Je bent er ${dl(t)} om ${hm(t)} 
+<p>At ${dist(p.km,1)}, ${p.off<.05?'right on the route':Math.round(p.off*100)*10+' m off route'}<br>You arrive ${dl(t)} at ${hm(t)} 
+
+${st?'Haal uit plan':'Voeg toe'}
+${st?'Remove from plan':'Add to plan'}
+
+${nt?'Niet hier slapen':'Slaap hier'}
+${nt?'Don’t sleep here':'Sleep here'}
+
+Verzonnen voorbeeldplek
+Made-up example place
+
+Je komt hier vaker langs. Stop op:
+You pass here more than once. Stop at:
+
+Verwijder eigen plek
+Remove your place
+
+s.replace(/Mo/g,'ma').replace(/Tu/g,'di').replace(/We/g,'wo').replace(/Th/g,'do').replace(/Fr/g,'vr').replace(/Sa/g,'za').replace(/Su/g,'zo').replace(/PH/g,'feestdagen').replace(/\boff\b|\bclosed\b/g,'dicht')
+s.replace(/PH/g,'public holidays').replace(/\boff\b/g,'closed')
+
+Deze plek ligt meer dan 5 km van je route.
+This place is more than 5 km from your route.
+
+||'Eigen plek'
+||'My place'
+
+>Dag ${d.i+1}${w>120
+>Day ${d.i+1}${w>120
+
+${D.length} ${D.length==1?'dag':'dagen'}, ${Object
+${D.length} ${D.length==1?'day':'days'}, ${Object
+
+>Deel opnieuw in<
+>Split again<
+
+Afstand tussen stops
+Distance between stops
+
+>Eten elke ${dist(v,0)}
+>Food every ${dist(v,0)}
+
+Afstand tussen waterpunten
+Distance between water points
+
+${v?'Water elke '+dist(v,0):'Geen water'}
+${v?'Water every '+dist(v,0):'No water'}
+
+'Stel opnieuw voor':'Stel stops voor'
+'Suggest again':'Suggest stops'
+
+<span>Bekijk ${n==1?'het waterpunt':`alle ${n} waterpunten`}</span>
+<span>Show ${n==1?'the water point':`all ${n} water points`}</span>
+
+Langs deze route staan geen waterpunten in OpenStreetMap.
+OpenStreetMap has no water points along this route.
+
+'Wildkamperen of zelf regelen'
+'Wild camping or your own arrangement'
+
+Aankomst in het donker
+You arrive after dark
+
+,'Vertrek',`
+,'Start',`
+
+, zon op ${hm(s.up)}, onder ${hm(s.dn)}
+, sunrise ${hm(s.up)}, sunset ${hm(s.dn)}
+
+min pauze $
+min break $
+
+Andere plek in plaats van ${esc(p.n)}
+Another place instead of ${esc(p.n)}
+
+aria-label="Haal ${esc(p.n)} uit plan"
+aria-label="Remove ${esc(p.n)} from plan"
+
+:'Overnachten',
+:'Overnight',
+
+, vandaag ${dur(hrsOf(R,d.a,d.b))} fietsen
+, ${dur(hrsOf(R,d.a,d.b))} of riding today
+
+Kies overnachting dag ${d.i+1}
+Choose overnight stop for day ${d.i+1}
+
+>Wildkamperen op ${dist(d.b)}<
+>Wild camping at ${dist(d.b)}<
+
+>Deze nacht schrappen<
+>Remove this night<
+
+'aan de route':
+'on the route':
+
++' m opzij'} ${stat(a.x
++' m off route'} ${stat(a.x
+
+Geen andere plek in de buurt die dan open is.
+No other place nearby that is open at that time.
+
+${on?'Haal uit plan':'Voeg toe aan plan'}: $
+${on?'Remove from plan':'Add to plan'}: $
+
+Geen plekken gevonden. Zet meer soorten aan of pas je filters aan.
+No places found. Switch on more kinds or change your filters.
+
+${a.length==1?'plek':'plekken'}
+${a.length==1?'place':'places'}
+
+${a.length} plekken, per ${st} ${unit}
+${a.length} places, per ${st} ${unit}
+
+${k*st} tot ${nf(
+${k*st} to ${nf(
+
+Zoek op naam of soort
+Search by name or kind
+
+aria-label="Zoek plekken"
+aria-label="Search places"
+
+Toon weer alle soorten
+Show all kinds again
+
+inView].filter(Boolean).length} aan`
+inView].filter(Boolean).length} on`
+
+Alleen mijn plan
+Only my plan
+
+Verberg dicht
+Hide closed
+
+Alleen direct aan de route
+Only right on the route
+
+Alleen wat nu op de kaart staat
+Only what’s on the map now
+
+>Water of eten<
+>Water or food<
+
+>Alleen winkels<
+>Shops only<
+
+Van een deel van de route ontbreken de plekken nog. Dat deel telt hier niet mee.
+Places are still missing for part of the route. That part is not counted here.
+
+Van ${dist(g.a,1)} tot ${dist(g.b,1)}, ongeveer ${dur(hrsOf(R,g.a,g.b))}. Neem ${nf(water(R,g),1)} l water mee.
+From ${dist(g.a,1)} to ${dist(g.b,1)}, about ${dur(hrsOf(R,g.a,g.b))}. Carry ${nf(water(R,g),1)} l of water.
+
+Geen lege stukken langer dan een kilometer.
+No empty stretches longer than a kilometre.
+
+Water is een richtlijn: ${nf(R.set.lph,1)} l per uur, aan te passen bij Rit. Bij hitte heb je meer nodig. Plekken tellen mee, ook als ze dicht zijn.
+Water is a guideline: ${nf(R.set.lph,1)} l per hour, which you can change under Ride. You need more in the heat. Places count even when they are closed.
+
+'Startdatum'
+'Start date'
+
+'Vertrek dag 1'
+'Start on day 1'
+
+'Vertrek latere dagen'
+'Start on later days'
+
+`Snelheid (${unit}/u)`
+`Speed (${unit}/h)`
+
+>Afstand per dag<
+>Distance per day<
+
+>Uren per dag<
+>Hours per day<
+
+`Per dag (${unit})`
+`Per day (${unit})`
+
+'Uren fietsen'
+'Hours of riding'
+
+'Pauze per stop (min)'
+'Break per stop (min)'
+
+<label>Slapen<
+<label>Sleeping<
+
+'Maakt niet uit'
+'No preference'
+
+'Hotel of pension'
+'Hotel or guest house'
+
+['c','Camping'],['w','Wildkamperen']
+['c','Campsite'],['w','Wild camping']
+
+'Water (l per uur)'
+'Water (l per hour)'
+
+Reken met klimmen en dalen
+Take climbing into account
+
+Je snelheid geldt dan voor vlak terrein.
+Your speed then applies to flat terrain.
+
+ Hoogteverschillen kosten je op deze route ongeveer ${dur(Math.max(0,hrsOf(R,0,R.len)-R.len/s.speed))} extra.
+ Climbing adds about ${dur(Math.max(0,hrsOf(R,0,R.len)-R.len/s.speed))} on this route.
+
+>Deel dagen in<
+>Split into days<
+
+>Zoekafstand<
+>Search distance<
+
+} van de route</option>
+} from the route</option>
+
+>Haal plekken opnieuw op<
+>Fetch places again<
+
++' m klimmen'
++' m climbing'
+
+${R.demo?'verzonnen ':''}plekken`
+${R.demo?'made-up ':''}places`
+
+>Hele route<
+>Whole route<
+
+>Dag ${d.i+1}, ${dist(d.b-d.a)}</option>
+>Day ${d.i+1}, ${dist(d.b-d.a)}</option>
+
+'Van '+h.map(x=>dist(x[0])+' tot '+dist(x[1])).join(' en ')+' ontbreken de plekken nog.'
+'Places are still missing from '+h.map(x=>dist(x[0])+' to '+dist(x[1])).join(' and ')+'.'
+
+Er zijn nog geen plekken opgehaald.
+No places have been fetched yet.
+
+ Deze voorvertoning mag geen kaartdiensten benaderen, op je eigen site werkt het wel.
+ This preview can’t reach map services; it does work on your own site.
+
+ Je bent offline.
+ You are offline.
+
+ De kaartdiensten gaven geen antwoord.
+ The map services did not respond.
+
+>Haal plekken op<
+>Fetch places<
+
+'Route verwijderd','Zet terug'
+'Route deleted','Undo'
+
+'Dagen opnieuw ingedeeld','Herstel'
+'Days split again','Undo'
+
+x.n+' gekozen','Herstel'
+x.n+' chosen','Undo'
+
+Haal eerst plekken op
+Fetch places first
+
+`${n} ${n==1?'stop':'stops'} voorgesteld`:'Geen geschikte plekken gevonden die open zijn','Herstel'
+`${n} ${n==1?'stop':'stops'} suggested`:'No suitable places found that are open','Undo'
+
++' plekken gevonden'
++' places found'
+
+Tik op de kaart waar je eigen plek ligt
+Tap the map where your place is
+
+`${n} ${n==1?'stop gaat':'stops gaan'} mee${R.nights.length?', plus je overnachtingen':''}.`
+`${n} ${n==1?'stop is':'stops are'} included${R.nights.length?', plus your overnight stops':''}.`
+
+Je hebt nog geen stops gekozen, dus alleen de route gaat mee.
+You haven’t chosen any stops yet, so only the route is included.
+
+Niet opgeslagen
+Not saved
+
+Downloaden kan in deze weergave niet.
+Downloading isn’t possible in this view.
+
+'Slaap '+u
+'Sleep '+u
+
+', dag '
+', day '
+
+n:'Overnachting',km
+n:'Overnight',km
+
+(n?'Overnachting':CAT
+(n?'Overnight':CAT
+
+fn+' rapport.html'
+fn+' report.html'
+
+<html lang="nl"><meta charset="utf-8"><title>${
+<html lang="en"><meta charset="utf-8"><title>${
+
+${DD.length} ${DD.length==1?'dag':'dagen'}
+${DD.length} ${DD.length==1?'day':'days'}
+
+. Voorbeeldroute met verzonnen voorzieningen.
+. Example route with made-up places.
+
+<h2>Dag ${d.i+1}
+<h2>Day ${d.i+1}
+
+<tr><th>Tijd<th>Afstand<th>Stop<th>Kaart</tr>
+<tr><th>Time<th>Distance<th>Stop<th>Map</tr>
+
+<td>Vertrek<td>
+<td>Start<td>
+
+:'Wildkamperen':'Finish'
+:'Wild camping':'Finish'
+
+Langste stukken zonder water of eten
+Longest stretches without water or food
+
+<td>van ${dist(g.a,1)} tot ${dist(g.b,1)}
+<td>from ${dist(g.a,1)} to ${dist(g.b,1)}
+
+ l water</tr>
+ l of water</tr>
+
+Plekken © OpenStreetMap-bijdragers. Controleer openingstijden voor je erop rekent.
+Places © OpenStreetMap contributors. Check opening hours before you rely on them.
+
+${dist(g.l)} niets</text>
+${dist(g.l)} of nothing</text>
+
+${r.nights.length?'dagen':'dag'}, ${r.pl.length} plekken
+${r.nights.length?'days':'day'}, ${r.pl.length} places
+
+aria-label="Verwijder ${esc(r.n)}"
+aria-label="Delete ${esc(r.n)}"
+
+vanaf ${dist(g.a)}, ${nf(water(Z,g),1)} l mee
+from ${dist(g.a)}, carry ${nf(water(Z,g),1)} l
+
+<b>Dag ${d.i+1}, ${dist(d.b-d.a)}</b>
+<b>Day ${d.i+1}, ${dist(d.b-d.a)}</b>
+
+'Finish om '+hm
+'Finish at '+hm
+
+<div class="sm mut">${dl(t)} om ${hm(t)}</div>
+<div class="sm mut">${dl(t)} at ${hm(t)}</div>
+
+Aankomsttijden volgen uit je gemiddelde snelheid en je stops, en als je GPX hoogtes bevat ook uit klimmen en dalen. Wind telt niet mee. Bij openingstijden die Bidon niet zeker kan lezen, zoals seizoenen, staat ‘onbekend’. Feestdagen worden niet meegerekend.
+Arrival times follow from your average speed and your stops, and from climbing too if your GPX contains elevation. Wind is not included. Opening hours that Bidon can’t read reliably, such as seasonal ones, are shown as ‘unknown’. Public holidays are not taken into account.
