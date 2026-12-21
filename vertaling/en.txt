@@ -397,8 +397,8 @@ This place is more than 5 km from your route.
 ${D.length} ${D.length==1?'dag':'dagen'}, ${Object
 ${D.length} ${D.length==1?'day':'days'}, ${Object
 
->Deel opnieuw in<
->Split again<
+>Verdeel de dagen<
+>Split the days<
 
 Afstand tussen stops
 Distance between stops
@@ -619,7 +619,7 @@ No places have been fetched yet.
 'Route verwijderd','Zet terug'
 'Route deleted','Undo'
 
-'Dagen opnieuw ingedeeld','Herstel'
+'Dagen opnieuw verdeeld','Herstel'
 'Days split again','Undo'
 
 x.n+' gekozen','Herstel'
@@ -723,3 +723,9 @@ Arrival times follow from your average speed and your stops, and from climbing t
 
 De kaartdienst hapert, Bidon probeert het opnieuw.
 The map service is faltering, Bidon is trying again.
+
+n==1?'Bidon heeft 1 stop voor je gekozen':`Bidon heeft ${n} stops voor je gekozen`
+n==1?'Bidon picked 1 stop for you':`Bidon picked ${n} stops for you`
+
+'Je had deze route al, met je plan','Nieuwe kopie'
+'You already had this route, with your plan','New copy'
