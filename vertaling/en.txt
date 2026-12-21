@@ -598,8 +598,8 @@ ${R.demo?'made-up ':''}places`
 >Dag ${d.i+1}, ${dist(d.b-d.a)}</option>
 >Day ${d.i+1}, ${dist(d.b-d.a)}</option>
 
-'Van '+h.map(x=>dist(x[0])+' tot '+dist(x[1])).join(' en ')+' ontbreken de plekken nog.'
-'Places are still missing from '+h.map(x=>dist(x[0])+' to '+dist(x[1])).join(' and ')+'.'
+'Van '+h.map(x=>dist(x[0],0)+' tot '+dist(x[1],0)).join(' en ')+' ontbreken de plekken nog.'
+'Places are still missing from '+h.map(x=>dist(x[0],0)+' to '+dist(x[1],0)).join(' and ')+'.'
 
 Er zijn nog geen plekken opgehaald.
 No places have been fetched yet.
@@ -610,8 +610,8 @@ No places have been fetched yet.
  Je bent offline.
  You are offline.
 
- De kaartdiensten gaven geen antwoord.
- The map services did not respond.
+ De kaartdiensten gaven geen antwoord
+ The map services did not respond
 
 >Haal plekken op<
 >Fetch places<
@@ -720,3 +720,6 @@ from ${dist(g.a)}, carry ${nf(water(Z,g),1)} l
 
 Aankomsttijden volgen uit je gemiddelde snelheid en je stops, en als je GPX hoogtes bevat ook uit klimmen en dalen. Wind telt niet mee. Bij openingstijden die Bidon niet zeker kan lezen, zoals seizoenen, staat ‘onbekend’. Feestdagen worden niet meegerekend.
 Arrival times follow from your average speed and your stops, and from climbing too if your GPX contains elevation. Wind is not included. Opening hours that Bidon can’t read reliably, such as seasonal ones, are shown as ‘unknown’. Public holidays are not taken into account.
+
+De kaartdienst hapert, Bidon probeert het opnieuw.
+The map service is faltering, Bidon is trying again.
