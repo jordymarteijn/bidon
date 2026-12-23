@@ -100,8 +100,8 @@ From OpenStreetMap, which is kept up to date by volunteers. A place may have clo
 Wat gebeurt er met mijn GPX?
 What happens to my GPX?
 
-Het bestand wordt in je browser gelezen en niet geüpload. Om plekken te vinden gaan vereenvoudigde coördinaten van de route naar Postpass van Geofabrik, een openbare dienst met OpenStreetMap-gegevens. Reageert die niet, dan gaat dezelfde vraag naar ovp.dresel.systems of Private.coffee. Gevonden plekken bewaart Bidon een week in je browser. Dit zijn gratis diensten van vrijwilligers en kleine organisaties, dus ze kunnen soms even plat liggen.
-The file is read in your browser and is not uploaded. To find places, simplified coordinates of the route go to Postpass by Geofabrik, a public service with OpenStreetMap data. If it does not respond, the same question goes to ovp.dresel.systems or Private.coffee. Bidon keeps the places it finds in your browser for a week. These are free services run by volunteers and small organisations, so they can be down at times.
+Het bestand wordt in je browser gelezen en niet geüpload. Voor de plekken haalt Bidon de kaarttegels rond je route op bij OpenFreeMap. Voor de openingstijden, en bij heel lange routes, gaan vereenvoudigde coördinaten van de route naar Postpass van Geofabrik, ovp.dresel.systems of Private.coffee. Gevonden plekken bewaart Bidon een week in je browser. Dit zijn gratis diensten zonder garantie, dus ze kunnen soms even plat liggen.
+The file is read in your browser and is not uploaded. For the places, Bidon downloads the map tiles around your route from OpenFreeMap. For opening hours, and for very long routes, simplified coordinates of the route go to Postpass by Geofabrik, ovp.dresel.systems or Private.coffee. Bidon keeps the places it finds in your browser for a week. These are free services without guarantees, so they can be down at times.
 
 Hoe betrouwbaar zijn aankomst- en openingstijden?
 How reliable are arrival times and opening hours?
@@ -825,3 +825,9 @@ Fetching places. You can carry on.
 
 De kaartdiensten zijn nu niet bereikbaar. Je hebt je bestaande plekken nog.
 The map services can’t be reached right now. You still have your existing places.
+
+Plekgegevens via
+Place data via
+
+Openingstijden bijgewerkt
+Opening hours updated
