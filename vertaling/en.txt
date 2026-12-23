@@ -100,8 +100,8 @@ From OpenStreetMap, which is kept up to date by volunteers. A place may have clo
 Wat gebeurt er met mijn GPX?
 What happens to my GPX?
 
-Het bestand wordt in je browser gelezen en niet geüpload. Om plekken te vinden gaan vereenvoudigde coördinaten van de route naar Postpass van Geofabrik, een openbare dienst met OpenStreetMap-gegevens. Reageert die niet, dan gaat dezelfde vraag naar Overpass.
-The file is read in your browser and is not uploaded. To find places, simplified coordinates of the route go to Postpass by Geofabrik, a public service with OpenStreetMap data. If it does not respond, the same question goes to Overpass.
+Het bestand wordt in je browser gelezen en niet geüpload. Om plekken te vinden gaan vereenvoudigde coördinaten van de route naar Postpass van Geofabrik, een openbare dienst met OpenStreetMap-gegevens. Reageert die niet, dan gaat dezelfde vraag naar ovp.dresel.systems of Private.coffee. Gevonden plekken bewaart Bidon een week in je browser. Dit zijn gratis diensten van vrijwilligers en kleine organisaties, dus ze kunnen soms even plat liggen.
+The file is read in your browser and is not uploaded. To find places, simplified coordinates of the route go to Postpass by Geofabrik, a public service with OpenStreetMap data. If it does not respond, the same question goes to ovp.dresel.systems or Private.coffee. Bidon keeps the places it finds in your browser for a week. These are free services run by volunteers and small organisations, so they can be down at times.
 
 Hoe betrouwbaar zijn aankomst- en openingstijden?
 How reliable are arrival times and opening hours?
@@ -586,8 +586,8 @@ No places have been fetched yet.
  Je bent offline.
  You are offline.
 
- De kaartdiensten gaven geen antwoord
- The map services did not respond
+ De gratis kaartdiensten zijn nu niet bereikbaar. Dat ligt niet aan je telefoon. Bidon probeert het vanzelf opnieuw.
+ The free map services can’t be reached right now. This is not caused by your phone. Bidon will keep trying.
 
 >Haal plekken op<
 >Fetch places<
@@ -819,3 +819,9 @@ title="${t}">${ic(i)}</div>`})}).addTo(LP);fl(A,'#0c2230','M9 6l9 6-9 6z','Start
 
 a.length+' plekken':p.n
 a.length+' places':p.n
+
+Plekken worden opgehaald. Je kunt gewoon verder.
+Fetching places. You can carry on.
+
+De kaartdiensten zijn nu niet bereikbaar. Je hebt je bestaande plekken nog.
+The map services can’t be reached right now. You still have your existing places.
