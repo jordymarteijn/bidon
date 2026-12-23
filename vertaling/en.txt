@@ -238,8 +238,8 @@ toLocaleString('en-GB'
 Math.floor(m/60)+' u'
 Math.floor(m/60)+' h'
 
-kan in de winter dicht zijn
-may be off in winter
+in de winter onzeker
+uncertain in winter
 
 tijden onbekend
 hours unknown
@@ -394,9 +394,6 @@ This place is more than 5 km from your route.
 >Dag ${d.i+1}${w>120
 >Day ${d.i+1}${w>120
 
-${D.length} ${D.length==1?'dag':'dagen'}, ${Object
-${D.length} ${D.length==1?'day':'days'}, ${Object
-
 >Verdeel de dagen<
 >Split the days<
 
@@ -415,8 +412,8 @@ ${v?'Water every '+dist(v,0):'No water'}
 'Stel opnieuw voor':'Stel stops voor'
 'Suggest again':'Suggest stops'
 
-<span>Bekijk ${n==1?'het waterpunt':`alle ${n} waterpunten`}</span>
-<span>Show ${n==1?'the water point':`all ${n} water points`}</span>
+<span>Bekijk ${W==1?'het waterpunt':`alle ${W} waterpunten`}</span>
+<span>Show ${W==1?'the water point':`all ${W} water points`}</span>
 
 Langs deze route staan geen waterpunten in OpenStreetMap.
 OpenStreetMap has no water points along this route.
@@ -426,27 +423,6 @@ OpenStreetMap has no water points along this route.
 
 Aankomst in het donker
 You arrive after dark
-
-,'Vertrek',`
-,'Start',`
-
-, zon op ${hm(s.up)}, onder ${hm(s.dn)}
-, sunrise ${hm(s.up)}, sunset ${hm(s.dn)}
-
-min pauze $
-min break $
-
-Andere plek in plaats van ${esc(p.n)}
-Another place instead of ${esc(p.n)}
-
-aria-label="Haal ${esc(p.n)} uit plan"
-aria-label="Remove ${esc(p.n)} from plan"
-
-:'Overnachten',
-:'Overnight',
-
-, vandaag ${dur(hrsOf(R,d.a,d.b))} fietsen
-, ${dur(hrsOf(R,d.a,d.b))} of riding today
 
 Kies overnachting dag ${d.i+1}
 Choose overnight stop for day ${d.i+1}
@@ -589,8 +565,8 @@ Your speed then applies to flat terrain.
 +' m klimmen'
 +' m climbing'
 
-${R.demo?'verzonnen ':''}plekken`
-${R.demo?'made-up ':''}places`
+${R.demo?'verzonnen ':''}plekken</span>
+${R.demo?'made-up ':''}places</span>
 
 >Hele route<
 >Whole route<
@@ -627,9 +603,6 @@ x.n+' chosen','Undo'
 
 Haal eerst plekken op
 Fetch places first
-
-`${n} ${n==1?'stop':'stops'} voorgesteld`:'Geen geschikte plekken gevonden die open zijn','Herstel'
-`${n} ${n==1?'stop':'stops'} suggested`:'No suitable places found that are open','Undo'
 
 +' plekken gevonden'
 +' places found'
@@ -729,3 +702,120 @@ n==1?'Bidon picked 1 stop for you':`Bidon picked ${n} stops for you`
 
 'Je had deze route al, met je plan','Nieuwe kopie'
 'You already had this route, with your plan','New copy'
+
+${D.length>1?'dagen':'finish'}
+${D.length>1?'days':'finish'}
+
+<b>${dur(ride)}</b>fietsen<
+<b>${dur(ride)}</b>riding<
+
+>langste leeg<
+>longest gap<
+
+Eten elke ${dist(R.set.every||30,0)}, ${(R.set.water??20)?'water elke '+dist(R.set.water??20,0):'geen water'}
+Food every ${dist(R.set.every||30,0)}, ${(R.set.water??20)?'water every '+dist(R.set.water??20,0):'no water'}
+
+${dist(g.l)} zonder water of eten vanaf ${dist(g.a)}. Neem ${nf(water(R,g),1)} l mee.
+${dist(g.l)} without water or food from ${dist(g.a)}. Carry ${nf(water(R,g),1)} l.
+
+, ${dur(hrsOf(R,d.a,d.b))} fietsen</div>
+, ${dur(hrsOf(R,d.a,d.b))} of riding</div>
+
+<b>Vertrek</b>
+<b>Start</b>
+
+>Zon op ${hm(s.up)}, onder ${hm(s.dn)}<
+>Sunrise ${hm(s.up)}, sunset ${hm(s.dn)}<
+
+data-go="${esc(p.id)}">Kaart<
+data-go="${esc(p.id)}">Map<
+
+Kortere pauze
+Shorter break
+
+Langere pauze
+Longer break
+
+aria-label="Haal ${esc(p.n)} uit plan">Verwijder<
+aria-label="Remove ${esc(p.n)} from plan">Remove<
+
+<b>Overnachten</b>
+<b>Overnight</b>
+
+Of kies een andere plek
+Or pick another place
+
+p.n+' uit je plan gehaald','Herstel'
+p.n+' removed from your plan','Undo'
+
+'Stops aangepast aan je nieuwe tijden'
+'Stops adjusted to your new times'
+
+!n?'Geen geschikte plekken gevonden die open zijn':msg||`${n} ${n==1?'stop':'stops'} voorgesteld`,'Herstel'
+!n?'No suitable places found that are open':msg||`${n} ${n==1?'stop':'stops'} suggested`,'Undo'
+
+Deze browser geeft geen locatie door
+This browser doesn’t share a location
+
+Geef Bidon toegang tot je locatie in de instellingen van je telefoon
+Allow Bidon to use your location in your phone’s settings
+
+Stop met volgen
+Stop tracking
+
+Volg mij op de kaart
+Follow me on the map
+
+'Geen signaal'
+'No signal'
+
+`Je bent ${dist(live.far)} van de route`
+`You are ${dist(live.far)} from the route`
+
+'Locatie zoeken'
+'Finding your location'
+
+Zodra je dichterbij komt, zie je wat er voor je ligt.
+Once you get closer, you will see what lies ahead.
+
+Je locatie blijft op dit apparaat.
+Your location stays on this device.
+
+ m opzij</small>`:''}</span></button>`:''
+ m off route</small>`:''}</span></button>`:''
+
+nog ${dist(a.d.b-live.k)} tot ${a.d.n?a.d.bed?esc(a.d.bed.n):'je slaapplek':'de finish'}, rond ${hm
+${dist(a.d.b-live.k)} to ${a.d.n?a.d.bed?esc(a.d.bed.n):'your overnight stop':'the finish'}, around ${hm
+
+>Je bent ${nf(Math.round(live.off*100)*10)} m van de route<
+>You are ${nf(Math.round(live.off*100)*10)} m from the route<
+
+`Over ${dist(a.g.a-live.k,1)}: `:'Nu: '}${dist(a.g.l)} zonder water of eten<
+`In ${dist(a.g.a-live.k,1)}: `:'Now: '}${dist(a.g.l)} without water or food<
+
+it('Eten',a.e)
+it('Food',a.e)
+
+it('Volgende stop',a.s)
+it('Next stop',a.s)
+
+Je komt hier vaker langs. Klopt ${dist(live.k,0)} niet?
+You pass here more than once. Is ${dist(live.k,0)} wrong?
+
+'Verder met '+me.n
+'Continue with '+me.n
+
+Onderweg: waar ben ik
+On the road: where am I
+
+Wat doet Bidon onderweg?
+What does Bidon do on the road?
+
+Open je route en tik op de pijl bij de kaart. Je ziet waar je bent, hoe ver het nog is naar water, eten en je volgende stop, en je krijgt een seintje op het scherm als er een lang leeg stuk aankomt. Je locatie blijft op je telefoon. Bidon volgt je alleen zolang het scherm aanstaat, en dat kost accu.
+Open your route and tap the arrow on the map. You see where you are and how far it is to water, food and your next stop, and the screen warns you when a long empty stretch is coming up. Your location stays on your phone. Bidon only follows you while the screen is on, which uses battery.
+
+title="${t}">${ic(i)}</div>`})}).addTo(LP);fl(A,'#0c2230','M9 6l9 6-9 6z','Vertrek')
+title="${t}">${ic(i)}</div>`})}).addTo(LP);fl(A,'#0c2230','M9 6l9 6-9 6z','Start')
+
+a.length+' plekken':p.n
+a.length+' places':p.n
